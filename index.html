@@ -1633,10 +1633,11 @@
       var authorImg = document.getElementById('author-main-img');
       if (authorImg) {
         var aVariants = [
+          'https://raw.githubusercontent.com/Gildiyaperevod26/gildiyaperevoda/main/photo.png',
+          'https://raw.githubusercontent.com/Gildiyaperevod26/gildiyaperevoda/master/photo.png',
+          'photo.png', 'photo.PNG',
           'photo.jpg', 'photo.JPG', 'photo.jpeg', 'photo.JPEG',
-          'photo.png', 'photo.PNG', 'photo.jpg.png',
-          './photo.jpg', './photo.png',
-          'images/photo.jpg', 'img/photo.jpg'
+          './photo.png', './photo.jpg'
         ];
         var aIdx = 0;
         authorImg.onerror = function() {
